@@ -1,0 +1,1 @@
+Each Student will be responsible for preparing and presenting a case study of a Health Tech startup or product in the topic of that session.  Students will sign up start of the semester.
