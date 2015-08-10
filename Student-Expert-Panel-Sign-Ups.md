@@ -1,0 +1,1 @@
+2 Students will be responsible for introducing each guest speaker and posing questions after their presentation. Students will sign up start of the semester.
